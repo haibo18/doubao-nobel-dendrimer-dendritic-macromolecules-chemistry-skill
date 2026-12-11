@@ -1,0 +1,5 @@
+name = "doubao-nobel-dendrimer-dendritic-macromolecules-chemistry-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
